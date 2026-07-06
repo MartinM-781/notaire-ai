@@ -1,0 +1,25 @@
+# Environnements Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets — ne JAMAIS committer
+.env
+.env.share
+client_secret.json
+*.pem
+*.key
+
+# Données locales (comptes, tokens OAuth chiffrés, corrections)
+data/*.db
+*.db
+
+# Artefacts de packaging
+notaire-ai-demo.zip
+*.zip
+
+# IDE / outils locaux
+.idea/
+.vscode/
+.claude/
+kill-vm.bat

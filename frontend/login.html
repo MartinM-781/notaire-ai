@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>NotaireAI — Connexion</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    :root {
+      --bg: #f4f0e8;
+      --panel: #ffffff;
+      --ink: #1c1f24;
+      --ink-soft: #4a5260;
+      --ink-mute: #8b95a4;
+      --accent: #6f2a23;
+      --accent-dark: #531c16;
+      --gold: #b08c5b;
+      --border: #e3dccf;
+      --error: #b91c1c;
+      --error-soft: #fde2e2;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; min-height: 100%; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      background: var(--panel);
+      border-radius: 10px;
+      box-shadow: 0 4px 24px rgba(28,31,36,0.10);
+      width: 420px;
+      max-width: 92vw;
+      overflow: hidden;
+    }
+    .brand {
+      background: linear-gradient(180deg, #7d3028 0%, var(--accent) 100%);
+      color: white;
+      padding: 32px 28px 24px;
+      text-align: center;
+    }
+    .brand h1 {
+      margin: 0 0 4px;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 32px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+    .brand .mark {
+      display: inline-block;
+      width: 36px; height: 36px;
+      background: var(--gold);
+      color: var(--accent-dark);
+      text-align: center;
+      line-height: 36px;
+      border-radius: 50%;
+      font-family: Georgia, serif;
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .brand p { margin: 0; opacity: 0.85; font-size: 13px; letter-spacing: 0.3px; }
+    .tabs {
+      display: flex;
+      border-bottom: 1px solid var(--border);
+    }
+    .tab {
+      flex: 1;
+      padding: 14px 0;
+      text-align: center;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 13px;
+      color: var(--ink-mute);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      background: #fafafa;
+      transition: all 0.15s;
+    }
+    .tab.active {
+      color: var(--accent);
+      background: white;
+      border-bottom: 2px solid var(--accent);
+      margin-bottom: -1px;
+    }
+    form {
+      padding: 24px 28px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    label {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 11px;
+      color: var(--ink-mute);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      font-weight: 700;
+    }
+    input {
+      padding: 11px 13px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 14px;
+      font-family: inherit;
+      color: var(--ink);
+      background: white;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    input:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(111, 42, 35, 0.1);
+    }
+    button[type="submit"] {
+      padding: 12px 16px;
+      background: var(--accent);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 6px;
+      transition: background 0.15s;
+    }
+    button[type="submit"]:hover { background: var(--accent-dark); }
+    button[type="submit"]:disabled { opacity: 0.6; cursor: not-allowed; }
+    .err {
+      background: var(--error-soft);
+      color: var(--error);
+      padding: 10px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+      display: none;
+    }
+    .err.show { display: block; }
+    .footer {
+      padding: 14px 28px;
+      background: #fafafa;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--ink-mute);
+      text-align: center;
+    }
+    .hint { font-size: 11px; color: var(--ink-mute); margin-top: -8px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="brand">
+      <div class="mark">N</div>
+      <h1>NotaireAI</h1>
+      <p>Boîte de réception assistée</p>
+    </div>
+    <div class="tabs">
+      <div class="tab active" data-tab="login">Connexion</div>
+      <div class="tab" data-tab="signup">Créer un compte</div>
+    </div>
+
+    <form id="login-form" data-form="login">
+      <div class="err" id="login-err"></div>
+      <label>Email
+        <input type="email" name="email" required autocomplete="username" placeholder="vous@etude.fr">
+      </label>
+      <label>Mot de passe
+        <input type="password" name="password" required autocomplete="current-password" minlength="8">
+      </label>
+      <button type="submit">Se connecter</button>
+    </form>
+
+    <form id="signup-form" data-form="signup" style="display:none;">
+      <div class="err" id="signup-err"></div>
+      <label>Nom complet (optionnel)
+        <input type="text" name="display_name" placeholder="Maître Sophie Dupont">
+      </label>
+      <label>Email
+        <input type="email" name="email" required autocomplete="username" placeholder="vous@etude.fr">
+      </label>
+      <label>Mot de passe
+        <input type="password" name="password" required autocomplete="new-password" minlength="8">
+      </label>
+      <div class="hint">Minimum 8 caractères.</div>
+      <button type="submit">Créer mon compte</button>
+    </form>
+
+    <div class="footer">Les données restent sur le serveur que tu as déployé.</div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.tab').forEach(t => {
+      t.addEventListener('click', () => {
+        document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+        t.classList.add('active');
+        const which = t.dataset.tab;
+        document.querySelectorAll('[data-form]').forEach(f => {
+          f.style.display = f.dataset.form === which ? 'flex' : 'none';
+        });
+      });
+    });
+
+    async function submitAuth(form, endpoint, errEl) {
+      errEl.classList.remove('show');
+      const data = Object.fromEntries(new FormData(form));
+      const btn = form.querySelector('button[type=submit]');
+      btn.disabled = true;
+      try {
+        const res = await fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          credentials: 'include',
+          body: JSON.stringify(data),
+        });
+        const out = await res.json();
+        if (!res.ok) {
+          errEl.textContent = out.detail || ('Erreur ' + res.status);
+          errEl.classList.add('show');
+          return;
+        }
+        window.location.href = '/';
+      } catch (e) {
+        errEl.textContent = 'Erreur réseau : ' + e.message;
+        errEl.classList.add('show');
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    document.getElementById('login-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      submitAuth(e.target, '/auth/login', document.getElementById('login-err'));
+    });
+    document.getElementById('signup-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      submitAuth(e.target, '/auth/signup', document.getElementById('signup-err'));
+    });
+  </script>
+</body>
+</html>

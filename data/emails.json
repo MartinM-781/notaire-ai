@@ -1,0 +1,122 @@
+[
+  {
+    "id": "mail-001",
+    "from_name": "Sophie Martin",
+    "from_email": "sophie.martin@gmail.com",
+    "subject": "Demande de rendez-vous - donation à mes enfants",
+    "received_at": "2026-05-20T09:14:00",
+    "body": "Bonjour Maître,\n\nMon mari et moi souhaitons effectuer une donation-partage en faveur de nos trois enfants. Nous aimerions vous rencontrer pour en discuter et savoir quels documents préparer.\n\nNous sommes disponibles plutôt en fin de journée, idéalement la semaine du 1er juin. Pouvez-vous nous proposer un créneau ?\n\nBien cordialement,\nSophie Martin"
+  },
+  {
+    "id": "mail-002",
+    "from_name": "Jean-Pierre Lefèvre",
+    "from_email": "jp.lefevre@orange.fr",
+    "subject": "Avancement dossier succession Lefèvre",
+    "received_at": "2026-05-20T10:42:00",
+    "body": "Maître,\n\nPouvez-vous me dire où en est le dossier de succession de mon père (décédé le 12 janvier) ? Cela fait maintenant plus de quatre mois et je n'ai pas eu de nouvelles depuis l'inventaire.\n\nMes frères s'impatientent également. Merci de m'indiquer où nous en sommes et les prochaines étapes.\n\nCordialement,\nJean-Pierre Lefèvre"
+  },
+  {
+    "id": "mail-003",
+    "from_name": "Cabinet Durand & Associés",
+    "from_email": "contact@durand-avocats.fr",
+    "subject": "Transmission de pièces - dossier Bernard / SCI Les Tilleuls",
+    "received_at": "2026-05-21T08:05:00",
+    "body": "Maître,\n\nVeuillez trouver ci-joint les statuts mis à jour de la SCI Les Tilleuls ainsi que l'extrait Kbis de moins de trois mois, comme demandé pour la signature de l'acte de vente prévue le 4 juin.\n\nBien à vous,\nMaître Élise Durand"
+  },
+  {
+    "id": "mail-004",
+    "from_name": "Antoine Roussel",
+    "from_email": "antoine.roussel@hotmail.fr",
+    "subject": "RDV achat appartement - signature compromis",
+    "received_at": "2026-05-21T11:30:00",
+    "body": "Bonjour,\n\nNous venons de signer une offre d'achat pour un appartement à Lyon 3e (vendeurs : M. et Mme Petit). L'agence nous a indiqué que vous gérez la transaction côté vendeur.\n\nPouvons-nous convenir d'un rendez-vous pour la signature du compromis ? Nous sommes disponibles tous les après-midis, sauf le mercredi.\n\nMerci d'avance,\nAntoine et Camille Roussel"
+  },
+  {
+    "id": "mail-005",
+    "from_name": "Marie Dubois",
+    "from_email": "marie.dubois83@free.fr",
+    "subject": "Question sur les frais de notaire",
+    "received_at": "2026-05-21T14:20:00",
+    "body": "Bonjour Maître,\n\nNous envisageons l'achat d'une maison ancienne à 285 000 € à Aix-en-Provence. Pourriez-vous m'indiquer le montant approximatif des frais de notaire ?\n\nMerci par avance,\nMarie Dubois"
+  },
+  {
+    "id": "mail-006",
+    "from_name": "GAGNEZ MAINTENANT",
+    "from_email": "promo@offre-exceptionnelle.biz",
+    "subject": "Votre cabinet a gagné 50 000 € !!!",
+    "received_at": "2026-05-21T16:00:00",
+    "body": "Félicitations !!! Vous êtes le grand gagnant de notre tirage au sort. Cliquez ici pour recevoir vos 50 000 € immédiatement. Offre valable 24h seulement."
+  },
+  {
+    "id": "mail-007",
+    "from_name": "Pierre Lambert",
+    "from_email": "p.lambert@laposte.net",
+    "subject": "Relance - acte de notoriété",
+    "received_at": "2026-05-22T08:45:00",
+    "body": "Maître,\n\nJe vous avais transmis les documents pour l'acte de notoriété de ma mère il y a six semaines. Je n'ai toujours rien reçu malgré ma relance du 5 mai.\n\nPouvez-vous me confirmer la date de signature ? La banque me demande ce document pour débloquer les comptes.\n\nCordialement,\nP. Lambert"
+  },
+  {
+    "id": "mail-008",
+    "from_name": "Claire Fontaine",
+    "from_email": "claire.fontaine@gmail.com",
+    "subject": "RDV PACS",
+    "received_at": "2026-05-22T10:15:00",
+    "body": "Bonjour,\n\nMon compagnon et moi souhaitons conclure un PACS chez vous. Quels documents devons-nous apporter et quels sont vos prochains créneaux disponibles ?\n\nMerci,\nClaire Fontaine"
+  },
+  {
+    "id": "mail-009",
+    "from_name": "Banque Crédit du Sud",
+    "from_email": "service.notaires@cds-banque.fr",
+    "subject": "Mainlevée d'hypothèque - dossier 2024-887",
+    "received_at": "2026-05-22T13:00:00",
+    "body": "Maître,\n\nNous accusons réception de votre demande de mainlevée pour le bien situé 14 rue des Lilas. Veuillez trouver ci-joint l'attestation de remboursement total du prêt. La mainlevée peut être établie.\n\nCordialement,\nService notaires - Crédit du Sud"
+  },
+  {
+    "id": "mail-010",
+    "from_name": "Hélène Garnier",
+    "from_email": "helene.garnier@yahoo.fr",
+    "subject": "Modification testament",
+    "received_at": "2026-05-22T15:30:00",
+    "body": "Maître,\n\nJ'aimerais modifier le testament que nous avions rédigé ensemble en 2022. Ma situation familiale a évolué (remariage) et je souhaite revoir les dispositions.\n\nQuand pouvez-vous me recevoir ? Je préfère le matin si possible.\n\nMerci,\nHélène Garnier"
+  },
+  {
+    "id": "mail-011",
+    "from_name": "Thomas Mercier",
+    "from_email": "thomas.mercier.pro@gmail.com",
+    "subject": "Vente terrain - question sur la TVA",
+    "received_at": "2026-05-22T17:10:00",
+    "body": "Bonjour Maître,\n\nJe vends un terrain à bâtir détenu par ma SCI (régime IS). L'acquéreur me demande si la vente est soumise à TVA sur marge ou TVA totale. Pouvez-vous m'éclairer avant qu'on signe le compromis ?\n\nMerci,\nThomas Mercier"
+  },
+  {
+    "id": "mail-012",
+    "from_name": "Lucie Bonnet",
+    "from_email": "lucie.bonnet@orange.fr",
+    "subject": "Confirmation présence RDV vendredi 14h",
+    "received_at": "2026-05-23T07:50:00",
+    "body": "Bonjour Maître,\n\nJe vous confirme ma présence au rendez-vous de vendredi 29 mai à 14h pour la signature de l'acte de vente.\n\nÀ vendredi,\nLucie Bonnet"
+  },
+  {
+    "id": "mail-013",
+    "from_name": "Olivier Chevalier",
+    "from_email": "o.chevalier@chevalier-conseil.com",
+    "subject": "Demande devis - cession fonds de commerce",
+    "received_at": "2026-05-23T09:25:00",
+    "body": "Maître,\n\nJ'envisage de céder mon fonds de commerce (boulangerie-pâtisserie, CA 480k€/an) et souhaiterais avoir une estimation de vos honoraires et un calendrier prévisionnel.\n\nPouvez-vous m'envoyer un devis ?\n\nCordialement,\nOlivier Chevalier"
+  },
+  {
+    "id": "mail-014",
+    "from_name": "Mairie de Saint-Genis",
+    "from_email": "urbanisme@saint-genis.fr",
+    "subject": "Réponse purge droit de préemption - 22 rue de la Paix",
+    "received_at": "2026-05-23T10:00:00",
+    "body": "Maître,\n\nSuite à votre DIA reçue le 8 avril 2026 concernant le bien sis 22 rue de la Paix, la commune renonce à exercer son droit de préemption urbain.\n\nVous trouverez ci-joint la décision officielle.\n\nCordialement,\nService Urbanisme - Mairie de Saint-Genis"
+  },
+  {
+    "id": "mail-015",
+    "from_name": "Nadia El Khoury",
+    "from_email": "nadia.elkhoury@gmail.com",
+    "subject": "Achat maison - documents à fournir",
+    "received_at": "2026-05-23T11:15:00",
+    "body": "Bonjour Maître,\n\nNous avons signé hier le compromis pour la maison du chemin des Vignes. Pouvez-vous me transmettre la liste complète des pièces que mon mari et moi devons vous fournir pour la signature de l'acte authentique prévue en juillet ?\n\nMerci beaucoup,\nNadia El Khoury"
+  }
+]

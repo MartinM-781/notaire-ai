@@ -1,0 +1,12 @@
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.6
+anthropic>=0.39
+python-dotenv>=1.0
+google-auth>=2.30
+google-auth-oauthlib>=1.2
+google-api-python-client>=2.130
+msal>=1.28
+bcrypt>=4.1
+itsdangerous>=2.1
+cryptography>=42.0
